@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+  
+  .card {
+    @apply bg-surface border border-white/10 rounded-lg shadow-card;
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-background font-semibold px-4 py-2 rounded-md transition-colors duration-fast;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-surface/80 text-white border border-white/20 font-semibold px-4 py-2 rounded-md transition-colors duration-fast;
+  }
+}
